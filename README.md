@@ -5,9 +5,9 @@
 
 - 🌱 I’m currently learning **Web Development, React JS**
 
-- 👨‍💻 All of my projects are available at [portfolio.com](portfolio.com)
+- 👨‍💻 All of my projects are available at [https://my-portfolio-patil-lalit.netlify.app/](https://my-portfolio-patil-lalit.netlify.app/)
 
-- 💬 Ask me about **react**
+- 💬 Ask me about
 
 - 📫 How to reach me **shubham004patil@gmail.com**
 
